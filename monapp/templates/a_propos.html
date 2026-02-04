@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}À propos{% endblock %}
+
+{% block content %}
+<h1>À propos</h1>
+
+<p>
+    Cette application a été conçue pour illustrer l’utilisation
+    des vues et templates Django.
+</p>
+
+<img src="{% static 'monapp/images/image.png' %}"
+     alt="Image de présentation">
+{% endblock %}

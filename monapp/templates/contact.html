@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+<h1>Contactez-nous</h1>
+
+<form>
+    <input type="text" placeholder="Votre nom" required><br><br>
+    <input type="email" placeholder="Votre email" required><br><br>
+    <textarea rows="5" placeholder="Votre message"></textarea><br><br>
+    <button type="submit">Envoyer</button>
+</form>
+
+<h3>Informations de contact</h3>
+<p>Email : fonoborkambou02@gmail.com</p>
+<p>Téléphone : +221 77 821 64 96</p>
+{% endblock %}
